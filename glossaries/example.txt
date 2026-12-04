@@ -1,0 +1,5 @@
+# One term per line. Lines that start with # are ignored.
+# Keep it short: only names and terms the model is likely to get wrong (about 40 terms at most).
+# Do not commit client glossaries to this public repository; keep them in the client folder.
+מיקרוקופי
+אפיון שפה
